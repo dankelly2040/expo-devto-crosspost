@@ -110,6 +110,7 @@
     "your-skills-need-an-evaluation-mechanism"
   ],
   "failures": {
-    "changelog-sdk-58": 3
+    "changelog-sdk-58": 3,
+    "qa-swarm-expo-simulators-business-app": 1
   }
 }
