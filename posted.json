@@ -111,6 +111,6 @@
   ],
   "failures": {
     "changelog-sdk-58": 3,
-    "qa-swarm-expo-simulators-business-app": 1
+    "qa-swarm-expo-simulators-business-app": 2
   }
 }
