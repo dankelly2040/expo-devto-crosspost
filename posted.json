@@ -90,6 +90,7 @@
     "pasting-images-into-textinput-should-not-be-this-hard",
     "posh-manual-weekly-releases-to-continuous-delivery-with-expo",
     "purrkour-webgpu-typegpu-game-expo-three-days",
+    "qa-swarm-expo-simulators-business-app",
     "samio-learning-solo-developer-expo-case-study",
     "seth-webster-joined-expo",
     "ship-to-production-from-your-phone",
@@ -110,7 +111,6 @@
     "your-skills-need-an-evaluation-mechanism"
   ],
   "failures": {
-    "changelog-sdk-58": 3,
-    "qa-swarm-expo-simulators-business-app": 2
+    "changelog-sdk-58": 3
   }
 }
