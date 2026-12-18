@@ -51,6 +51,7 @@
     "deferred-deep-linking-the-right-way",
     "doodle-brawl-drawn-in-code",
     "doodraw-rust-gpu-engine-expo-config-plugin-100k-installs",
+    "dreambase-mobile-app-expo-supabase",
     "expo-agent-beta",
     "expo-app-awards-2026-winners",
     "expo-highlights-new-products-and-plans-for-the-future",
@@ -116,6 +117,6 @@
   ],
   "failures": {
     "changelog-sdk-58": 3,
-    "changelog-sdk-59-beta": 2
+    "changelog-sdk-59-beta": 3
   }
 }
